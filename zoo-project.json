@@ -1,0 +1,9 @@
+{
+  "zookeep-project-guid": "90f3931a-08a3-4075-9d95-e1788853c9ee",
+  "name": "tampermonkey-scripts",
+  "repo-type": "basic-2026",
+  "repository": {
+    "name": "tampermonkey-scripts",
+    "visibility": "public"
+  }
+}
