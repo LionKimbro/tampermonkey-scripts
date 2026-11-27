@@ -1,0 +1,39 @@
+title: Captain's Log
+version: 1
+
+
+== 2026-11-26 23:51:41 ==
+guid: a61192d1-8739-4afc-ad82-7500fa71721d
+date: 2026-11-26
+time: 23:51:41
+hook: argh!  we keep working on this!!
+tags: 
+major: false
+indent: 2
+
+  This time, I'm copying all the scripts into a src/ folder, and hopefully we'll be done with it.
+  conversation source: https://chatgpt.com/c/6b093557-9298-83e8-855a-7ab3f867ad72
+  
+  Looking for:
+    YouTube: Copy Transcript + Copy Video Info (from 2026-09-28)
+    https://chatgpt.com/c/6abad9c0-a510-83e8-97bf-4840a5afcdc2
+    ChatGPT Exporter -- from 2026-08-03 (first discussed 2025-05-21!!)
+    https://github.com/pionxzh/chatgpt-exporter?utm_source=chatgpt.com
+== 2026-11-26 23:51:41 ==
+guid: 7c54ea3e-2891-4c5e-b4ec-d92977244a8d
+date: 2026-11-26
+time: 23:51:41
+hook: argh!  we keep working on this!!
+tags: argh distress youtube chatgpt export exporter transcript
+major: false
+indent: 2
+supersedes: a61192d1-8739-4afc-ad82-7500fa71721d
+
+  This time, I'm copying all the scripts into a src/ folder, and hopefully we'll be done with it.
+  conversation source: https://chatgpt.com/c/6b093557-9298-83e8-855a-7ab3f867ad72
+  
+  Looking for:
+    YouTube: Copy Transcript + Copy Video Info (from 2026-09-28)
+    https://chatgpt.com/c/6abad9c0-a510-83e8-97bf-4840a5afcdc2
+    ChatGPT Exporter -- from 2026-08-03 (first discussed 2025-05-21!!)
+    https://github.com/pionxzh/chatgpt-exporter

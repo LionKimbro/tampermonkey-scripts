@@ -1,1 +1,10 @@
-{"items": []}
+{
+  "items": [
+    {
+      "path": "src/",
+      "filename": "youtube-info-transcript.user.js",
+      "hook": "YouTube Info & Transcript Copy TamperMonkey Script",
+      "kind": "file"
+    }
+  ]
+}
